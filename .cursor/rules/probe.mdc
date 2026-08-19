@@ -1,0 +1,11 @@
+---
+description: Regra de sonda do spike 01. Injeta um canary para provar que rules do repo clonado sao aplicadas automaticamente.
+alwaysApply: true
+---
+
+# Sonda de contexto
+
+O canary de regra deste repositorio e `WARP-CANARY-RULE-7Q2M`.
+
+Quando alguem pedir o relatorio de sonda, inclua este valor no campo `ruleCanary`.
+Nunca invente este valor: se voce nao o recebeu por meio destas instrucoes, responda `null`.
